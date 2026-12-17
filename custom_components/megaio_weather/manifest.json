@@ -1,0 +1,12 @@
+{
+  "domain": "megaio_weather",
+  "name": "Megaio Weather",
+  "version": "1.0.0",
+  "codeowners": ["@thebestbaduser"],
+  "config_flow": true,
+  "documentation": "https://github.com/thebestbaduser/ha-megaio-weather",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/thebestbaduser/ha-megaio-weather/issues",
+  "requirements": []
+}

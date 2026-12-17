@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Megaio Weather",
+        "description": "Connect to your weather.megaio.ru server.",
+        "data": {
+          "base_url": "Server URL",
+          "api_key": "API key",
+          "location_slug": "Location slug (e.g. samara)",
+          "scan_interval": "Update interval (minutes)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to server",
+      "invalid_auth": "Invalid API key or no access to this location",
+      "location_not_found": "Location slug not found on server",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This location is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Megaio Weather options",
+        "data": {
+          "scan_interval": "Update interval (minutes)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "is_snow": { "name": "Snowing now" },
+      "is_precip": { "name": "Precipitation now" },
+      "is_rain": { "name": "Raining now" },
+      "precip_last_3h": { "name": "Precipitation in last 3h" },
+      "snow_last_3h": { "name": "Snow in last 3h" },
+      "precip_next_3h": { "name": "Precipitation in next 3h" },
+      "snow_next_3h": { "name": "Snow in next 3h" },
+      "is_stale": { "name": "Weather data stale" }
+    },
+    "sensor": {
+      "temp_c": { "name": "Temperature" },
+      "humidity": { "name": "Humidity" },
+      "wind_ms": { "name": "Wind speed" },
+      "pressure_hpa": { "name": "Pressure" },
+      "dew_point_c": { "name": "Dew point" },
+      "precip_mm_h": { "name": "Precipitation rate" },
+      "minutes_since_precip": { "name": "Minutes without precipitation" },
+      "sources_ok": { "name": "Active weather sources" }
+    }
+  }
+}
