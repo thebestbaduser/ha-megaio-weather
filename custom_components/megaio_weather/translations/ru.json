@@ -39,8 +39,12 @@
       "is_rain": { "name": "Идёт дождь" },
       "precip_last_3h": { "name": "Осадки за последние 3ч" },
       "snow_last_3h": { "name": "Снег за последние 3ч" },
+      "precip_next_1h": { "name": "Осадки в ближайший 1ч" },
+      "snow_next_1h": { "name": "Снег в ближайший 1ч" },
       "precip_next_3h": { "name": "Осадки в ближайшие 3ч" },
       "snow_next_3h": { "name": "Снег в ближайшие 3ч" },
+      "precip_next_6h": { "name": "Осадки в ближайшие 6ч" },
+      "snow_next_6h": { "name": "Снег в ближайшие 6ч" },
       "is_stale": { "name": "Данные устарели" }
     },
     "sensor": {
@@ -51,6 +55,9 @@
       "dew_point_c": { "name": "Точка росы" },
       "precip_mm_h": { "name": "Интенсивность осадков" },
       "minutes_since_precip": { "name": "Минут без осадков" },
+      "snow_confidence": { "name": "Уверенность: снег сейчас" },
+      "snow_next_3h_confidence": { "name": "Уверенность: снег 3ч" },
+      "snow_next_6h_confidence": { "name": "Уверенность: снег 6ч" },
       "sources_ok": { "name": "Активных источников" }
     }
   }

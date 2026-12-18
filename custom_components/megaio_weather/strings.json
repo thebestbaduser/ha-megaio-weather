@@ -39,8 +39,12 @@
       "is_rain": { "name": "Raining now" },
       "precip_last_3h": { "name": "Precipitation in last 3h" },
       "snow_last_3h": { "name": "Snow in last 3h" },
+      "precip_next_1h": { "name": "Precipitation in next 1h" },
+      "snow_next_1h": { "name": "Snow in next 1h" },
       "precip_next_3h": { "name": "Precipitation in next 3h" },
       "snow_next_3h": { "name": "Snow in next 3h" },
+      "precip_next_6h": { "name": "Precipitation in next 6h" },
+      "snow_next_6h": { "name": "Snow in next 6h" },
       "is_stale": { "name": "Weather data stale" }
     },
     "sensor": {
@@ -51,6 +55,9 @@
       "dew_point_c": { "name": "Dew point" },
       "precip_mm_h": { "name": "Precipitation rate" },
       "minutes_since_precip": { "name": "Minutes without precipitation" },
+      "snow_confidence": { "name": "Snow confidence now" },
+      "snow_next_3h_confidence": { "name": "Snow confidence 3h" },
+      "snow_next_6h_confidence": { "name": "Snow confidence 6h" },
       "sources_ok": { "name": "Active weather sources" }
     }
   }

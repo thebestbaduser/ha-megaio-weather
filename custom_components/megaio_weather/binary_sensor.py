@@ -55,6 +55,18 @@ BINARY_SENSORS: tuple[MegaioBinarySensorDescription, ...] = (
         icon="mdi:snowflake-melt",
     ),
     MegaioBinarySensorDescription(
+        key="precip_next_1h",
+        translation_key="precip_next_1h",
+        data_key="precip_next_1h",
+        icon="mdi:weather-partly-rainy",
+    ),
+    MegaioBinarySensorDescription(
+        key="snow_next_1h",
+        translation_key="snow_next_1h",
+        data_key="snow_next_1h",
+        icon="mdi:snowflake-alert",
+    ),
+    MegaioBinarySensorDescription(
         key="precip_next_3h",
         translation_key="precip_next_3h",
         data_key="precip_next_3h",
@@ -64,6 +76,18 @@ BINARY_SENSORS: tuple[MegaioBinarySensorDescription, ...] = (
         key="snow_next_3h",
         translation_key="snow_next_3h",
         data_key="snow_next_3h",
+        icon="mdi:snowflake-alert",
+    ),
+    MegaioBinarySensorDescription(
+        key="precip_next_6h",
+        translation_key="precip_next_6h",
+        data_key="precip_next_6h",
+        icon="mdi:weather-partly-rainy",
+    ),
+    MegaioBinarySensorDescription(
+        key="snow_next_6h",
+        translation_key="snow_next_6h",
+        data_key="snow_next_6h",
         icon="mdi:snowflake-alert",
     ),
     MegaioBinarySensorDescription(
